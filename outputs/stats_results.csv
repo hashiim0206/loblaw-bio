@@ -1,0 +1,6 @@
+population,n_responders,n_nonresponders,median_resp,median_nonresp,mw_statistic,p_value,significant
+b_cell,993,975,9.432,9.788,459968.0,0.055672,no
+cd8_t_cell,993,975,24.728,24.603,478175.5,0.639058,no
+cd4_t_cell,993,975,30.221,29.658,515277.5,0.01334,YES
+nk_cell,993,975,14.509,14.799,464546.5,0.12106,no
+monocyte,993,975,19.61,19.942,466509.0,0.163126,no
