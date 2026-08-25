@@ -590,25 +590,6 @@ def render_subset(df, long):
                 mini_table(sc),
             ], md=4),
         ]),
-
-        dbc.Row([
-            dbc.Col(
-                dbc.Card(
-                    dbc.CardBody([
-                        html.P("Average B Cell Count",
-                               style={"color": COLORS["muted"], "fontSize": "0.82rem",
-                                      "textTransform": "uppercase", "letterSpacing": "0.05em", "marginBottom": "4px"}),
-                        html.P([
-                            "Melanoma males (all treatments), responders at time=0: ",
-                            html.Strong(f"{avg_b:.2f}", style={"color": "#ffa657", "fontSize": "1.1rem"}),
-                        ], style={"color": COLORS["text"], "marginBottom": 0}),
-                    ]),
-                    style={"background": COLORS["card"], "border": f"1px solid {COLORS['border']}",
-                           "borderRadius": "12px", "marginTop": "16px"},
-                ),
-                md=12,
-            ),
-        ]),
     ])
 
 
