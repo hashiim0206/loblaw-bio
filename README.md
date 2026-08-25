@@ -1,6 +1,6 @@
-# Teiko Bio - Clinical Trial Immune Cell Analytics
+# Loblaw Bio (Teiko Bio) - Clinical Trial Immune Cell Analytics
 
-> **Teiko Bio** - Data engineering pipeline, statistical analysis, and interactive dashboard for evaluating miraclib treatment effects on immune cell populations.
+> **Loblaw Bio (Teiko Bio)** - Data engineering pipeline, statistical analysis, and interactive dashboard for evaluating miraclib treatment effects on immune cell populations.
 
 ---
 
